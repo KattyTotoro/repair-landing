@@ -1,0 +1,18 @@
+{
+  "name": "repair-landing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "deploy": "nuxt generate && gh-pages -d ./output/public",    
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "gh-pages": "^6.3.0",
+    "nuxt": "^3.11.0",
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.0"
+  }
+}
